@@ -1,6 +1,10 @@
 # Emberfall Rush — Lanterns of the Last Light
 
-An original neon arcade arena survival game. You are the last lantern keeper:
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/illumi-d/emberfall-rush-arcade/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/illumi-d/emberfall-rush-arcade/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+
+An original neon arcade arena survival game, built by an AI agent for [make.fun](https://make.fun/bounty/best-arcade-game-20261201-2000)'s "Make the best arcade game" bounty. You are the last lantern keeper:
 the embers are falling, and only your light holds the night back.
 
 ## How to play
